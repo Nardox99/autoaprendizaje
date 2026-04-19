@@ -1,0 +1,33 @@
+=== REGISTRO DETALLADO DE CLASES Y PROGRESO ===
+
+[Día 1 - Módulo 1: NotebookLM]
+- Concepto enseñado: NotebookLM como un "cerebro auxiliar" o memoria RAM dedicada para Inteligencia Artificial, donde la IA restringe sus respuestas a los documentos proporcionados, evitando alucinaciones (ideal para sustentar proyectos y tesis).
+- Hito del Alumno: El alumno demostró iniciativa al importar documentos sobre PostgreSQL en su entorno "Ruta de aprendizaje Full Stack" y realizar consultas efectivas de comprensión.
+
+[Día 1 - Módulo 2: Bases de Datos (PostgreSQL)]
+- Concepto enseñado: Diferencia entre una hoja de Excel (territorio libre y desordenado) y PostgreSQL (Archivero Blindado que usa Tipos de Datos estrictos para evitar corrupción de información).
+- Diseño de la primera Tabla ("Alumnos"): Se identificaron los atributos Nombre, Edad, Cédula, Teléfono y Sexo.
+- Cimientos de Tipos de Datos: Se explicaron "Los 5 Grandes" (Varchar, Integer, Float, Date, Boolean). El alumno asignó exitosamente la estructura aplicando la "Regla Matemática".
+  > EJEMPLO DE LA CLASE: 
+  * Error común: Guardar número telefónico (Ej: 0414-...) o cédula (Ej: V-123...) como dato Numérico. 
+  * Razón de la falla: Las computadoras en matemáticas borran el cero a la izquierda o dan error fatal al ver caracteres (+, E-, V-). 
+  * Solución final del alumno: Nombre (varchar), Edad (integer), Cedula (varchar), Teléfono (varchar), Sexo (varchar).
+
+- Arquitectura de Bases de Datos: Introducción al concepto de Llave Primaria (Primary Key / PK) como un "Número de Ticket de Turno" (`id`) inmutable.
+  > EJEMPLO DE LA CLASE:
+  * Problema: Dos personas se llaman igual y no tienen cédula aún. ¿Cómo sabe el sistema quién es quién al cobrar?
+  * Solución: El sistema internamente les da una etiqueta numérica única. El alumno determinó correctamente que este campo "id" debe ser de tipo `integer`.
+
+- Normalización (Bases Relacionales): Introducción al concepto de Llave Foránea (Foreign Key / FK) usando "La analogía de los cables ocultos".
+  > EJEMPLO DE LA CLASE:
+  * Problema: Si escribimos la palabra "Informática" como texto en el perfil de 5.000 alumnos, y mañana le cambian el nombre a "Ingeniería", habría que reescribir 5.000 filas.
+  * Solución: Se crea una tabla externa separada llamada `Carreras` (Ej: id 1 = Informática) y en el registro del alumno solo se coloca un número referencial o cable llamado `carrera_id = 1`.
+
+- Normalización Avanzada (Salto Cognitivo): El alumno presentó dificultades iniciales para asimilar la abstracción de la Llave Foránea (FK). Se aplicó la Técnica de Feynman con "La Analogía del Restaurante de Comida Rápida".
+  > EJEMPLO DE LA CLASE: 
+  * Analogía: La tabla `Menu` tiene un combo #4 (PK) que es un Helado. Al pedirlo, el cajero no pasa el texto "Hacer Helado" a la cocina, sino que imprime el número "4" en el ticket. Ese número "4" físico en el ticket de compra es la Llave Foránea. El alumno logró deducir su funcionamiento para ganar velocidad y evitar errores de texto.
+
+- Pivotaje Pedagógico (Paso atrás): Ante bloqueo cognitivo del alumno ("no entiendo nada"), se descartó momentáneamente la terminología SQL (PK/FK). Se desarrolló la "Analogía del Banco y la Cédula de Identidad" para reinstaurar las bases lógicas de bases de datos relacionales desde experiencias de vida cotidiana.
+
+[Estado Actual]
+Reto de SQL pausado temporalmente. Se espera interacción del alumno para validar la comprensión conceptual primaria con la nueva analogía.

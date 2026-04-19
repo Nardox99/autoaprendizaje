@@ -1,0 +1,5 @@
+Módulo actual: Módulo 2 (Git & GitHub)
+Módulo completado: Módulo 1 (NotebookLM) finalizado con éxito.
+Último concepto aprendido: Repositorios de datos controlados y Grounding en IA ("Los datos se los damos nosotros").
+Estado del reto SQL (Postgres): En pausa (Analogía del Banco) a la espera de ser retomado en su módulo correspondiente.
+Próximo paso: Instalar Git y crear la configuración inicial del laboratorio local.
